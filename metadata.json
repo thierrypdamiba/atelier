@@ -1,0 +1,5 @@
+{
+  "name": "Streetwear Prototype Studio",
+  "description": "An AI-powered design assistant that uses popular items from StockX to generate prototype images for high-fashion streetwear brands like Supreme or Chrome Hearts.",
+  "requestFramePermissions": []
+}
