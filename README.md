@@ -2,6 +2,8 @@
 
 AI-powered design assistant that generates prototype images for high-fashion streetwear brands. Browse popular, trending & new items from StockX, then create custom design concepts with Gemini AI.
 
+🔗 **GitHub Repository:** https://github.com/thierrypdamiba/atelier
+
 ## Features
 - Browse streetwear, sneakers, accessories & collectibles
 - AI-powered image generation using Gemini
